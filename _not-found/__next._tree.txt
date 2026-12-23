@@ -1,0 +1,4 @@
+:HL["/creative-era-events/_next/static/chunks/3h02c0nxb4htd.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"4_7JEXguj1XicKP74zHHz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
